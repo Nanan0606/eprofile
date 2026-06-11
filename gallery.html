@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="page-header">
+    <h1>Gallery</h1>
+    <p>Memories I'll treasure forever</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+    <div class="gallery-grid fade-in">
+
+      <div class="gallery-item" onclick="openLight('pic/blue.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/blue.jpeg" alt="Picture Day">
+        </div>
+      </div>
+
+      <div class="gallery-item" onclick="openLight('pic/blues.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/blues.jpeg" alt="Katarsis">
+        </div>
+      </div>
+
+      <div class="gallery-item" onclick="openLight('pic/penang.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/penang.jpeg" alt="Penang">
+        </div>
+      </div>
+
+      <div class="gallery-item" onclick="openLight('pic/penang1.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/penang1.jpeg" alt="Penang">
+        </div>
+      </div>
+
+      <div class="gallery-item" onclick="openLight('pic/tasik.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/tasik.jpeg" alt="Tasik">
+        </div>
+      </div>
+
+      <div class="gallery-item" onclick="openLight('pic/group.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/group.jpeg" alt="Group">
+        </div>
+      </div>
+	  
+      <div class="gallery-item" onclick="openLight('pic/hiking.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/hiking.jpeg" alt="Hking">
+        </div>
+	  </div>
+	  
+      <div class="gallery-item" onclick="openLight('pic/agm.jpeg')">
+        <div class="gallery-placeholder">
+          <img src="pic/agm.jpeg" alt="agm">
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+  </footer>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLight(event)">
+  <div class="lightbox-inner">
+    <img class="lightbox-img" id="lb-img" src="" alt="">
+  </div>
+</div>
+
+<audio id="bgm" autoplay loop>
+  <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio = document.getElementById('bgm');
+window.addEventListener('load', () => {
+  const time = localStorage.getItem('audioTime');
+  if (time) audio.currentTime = parseFloat(time);
+  audio.play().catch(() => {});
+});
+setInterval(() => { localStorage.setItem('audioTime', audio.currentTime); }, 1000);
+
+function openLight(src) {
+  const img = document.getElementById('lb-img');
+  img.src = src;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+}
+function closeLight(e) {
+  if (e.target === document.getElementById('lightbox')) closeLightbox();
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+</script>
+</body>
+</html>

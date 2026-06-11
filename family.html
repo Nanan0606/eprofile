@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="family.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html" class="active">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="page-header">
+    <h1>My Family</h1>
+    <p>The people who are my whole world</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+    <div class="family-card">
+     <img id="family-img" src="pic/raya.jpeg" >
+    </div>
+  </div>
+  <div class="quote-block fade-in">
+    <p>"Family is not an important thing — it's everything. They are my roots, my strength, and my greatest love."</p>
+  </div>
+    <table width="100%" align="center"  cellspacing="5" cellpadding="10">
+      <tr class="family-card">
+	    <td rowspan="6"> My Family</td>
+        <td class="family-role">Father</td>
+		<td class="family-name">Mat Sulaiman bin Mat</td>        
+        <td class="family-note">My hero and my rock. He taught me to always be brave and never give up.</td>
+      </tr>
+      <tr class="family-card">
+        <td class="family-role">Mother</td>
+		<td class="family-name">Asmelinda binti Ismail</td>        
+        <td class="family-note">The warmest heart I know. Her love and prayers guide me every single day.</td>
+      </tr>
+      <tr class="family-card">
+        <td class="family-role">Grandfather</td>
+		<td class="family-name">Ismail bin Ali</td>        
+        <td class="family-note">A fountain of wisdom and stories. His words always carry so much meaning.</td>
+      </tr>
+      <tr class="family-card">
+        <td class="family-role">Me</div>
+		<td class="family-name">Nur Aleah Hanan binti Mat Sulaiman</div>        
+        <td class="family-note">The eldest granddaughter</td>
+	  </tr>	
+      <tr class="family-card">
+        <td class="family-role">Little brother</div>
+		<td class="family-name">Muhammad Aiman Naufal bin Mat Sulaiman</td>        
+        <td class="family-note">My protector and my first best friend. Always there to make me laugh.</td>
+      </tr>
+	  <tr class="family-card">
+	    <td class="family-role">Little sister</td>
+        <td class="family-name">Nur Arissa Sofia binti Mat Sulaiman</td>
+        <td class="family-note">My little sunshine. Watching them grow is one of life's greatest gifts.</td>
+      </tr>
+    </table
+  </div>
+	
+<audio id="bgm" autoplay loop>
+    <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio = document.getElementById('bgm');
+
+window.addEventListener('load', () => {
+    const time = localStorage.getItem('audioTime');
+    if (time) audio.currentTime = parseFloat(time);
+
+    audio.play().catch(() => {});
+});
+
+setInterval(() => {
+    localStorage.setItem('audioTime', audio.currentTime);
+}, 1000);
+</script>
+<footer>
+  <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+</footer>
+</main>
+</body>
+</html>

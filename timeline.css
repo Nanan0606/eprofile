@@ -1,0 +1,36 @@
+.timeline { position: relative; padding-left: 2rem; }
+.timeline::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 2px; background: linear-gradient(180deg, var(--gold), transparent);
+}
+.timeline-item {
+  position: relative; margin-bottom: 2.5rem;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(201,169,110,0.15);
+  border-radius: 12px; padding: 1.5rem 1.8rem;
+}
+.timeline-item::before {
+  content: ''; position: absolute; left: -2.45rem; top: 1.5rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--gold); box-shadow: 0 0 8px var(--gold);
+}
+.timeline-year {
+  font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 0.4rem;
+}
+.timeline-school {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem; color: var(--cream); margin-bottom: 0.3rem;
+}
+.timeline-detail { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+
+.achieve-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem; margin-top: 1.5rem;
+}
+.achieve-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; color: var(--cream);
+  margin: 3rem 0 0;
+}

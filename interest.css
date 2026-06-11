@@ -1,0 +1,121 @@
+    .interest-intro {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+      max-width: 65ch;
+      margin: 0 auto 3rem;
+      text-align: center;
+    }
+
+    .section-eyebrow {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 0.6rem;
+    }
+
+    .interest-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,169,110,0.15);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: all 0.35s;
+      position: relative;
+      overflow: hidden;
+    }
+    .interest-card::before {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--brown-light));
+      transform: scaleX(0); transition: transform 0.35s;
+    }
+    .interest-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-4px); }
+    .interest-card:hover::before { transform: scaleX(1); }
+    .interest-card .card-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+    .interest-card .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem; color: var(--cream); margin-bottom: 0.5rem;
+    }
+    .interest-card .card-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.7; }
+
+    .card-tag {
+      display: inline-block; margin-top: 1.1rem;
+      padding: 0.25rem 0.85rem;
+      border: 1px solid rgba(201,169,110,0.3); border-radius: 100px;
+      font-size: 0.7rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .interest-feature {
+      grid-column: 1 / -1;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 2.5rem; align-items: center;
+      background: rgba(201,169,110,0.05);
+      border: 1px solid rgba(201,169,110,0.2);
+      border-radius: 20px; padding: 2.5rem;
+      transition: all 0.35s; overflow: hidden; position: relative;
+    }
+    .interest-feature::before {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--brown-light));
+      transform: scaleX(0); transition: transform 0.35s;
+    }
+    .interest-feature:hover { background: rgba(201,169,110,0.09); }
+    .interest-feature:hover::before { transform: scaleX(1); }
+
+    .feature-visual {
+      border-radius: 14px;
+      background: radial-gradient(ellipse at 40% 50%, rgba(107,48,32,0.6) 0%, rgba(30,15,10,0.8) 100%);
+      border: 1px solid rgba(201,169,110,0.15);
+      aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem; position: relative; overflow: hidden;
+    }
+    .feature-visual::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 60% 40%, rgba(201,169,110,0.12) 0%, transparent 65%);
+    }
+    .feature-text .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem; color: var(--cream);
+      margin-bottom: 0.8rem; line-height: 1.2;
+    }
+    .feature-text .card-desc {
+      font-size: 0.9rem; color: var(--text-muted);
+      line-height: 1.75; margin-bottom: 1.2rem;
+    }
+
+    .section-gap { margin-top: 4rem; }
+
+    .bucket-list { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+    .bucket-item {
+      display: flex; align-items: center; gap: 1rem;
+      padding: 0.9rem 1.2rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,169,110,0.1);
+      border-radius: 10px; font-size: 0.88rem;
+      color: var(--text-muted); transition: background 0.25s, color 0.25s;
+    }
+    .bucket-item:hover { background: rgba(201,169,110,0.07); color: var(--cream); }
+    .bi-icon { font-size: 1.2rem; flex-shrink: 0; }
+    .bi-label { flex: 1; }
+    .bi-status {
+      font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 0.2rem 0.65rem; border-radius: 100px;
+    }
+    .status-done  { background: rgba(201,169,110,0.15); color: var(--gold); }
+    .status-soon  { background: rgba(107,48,32,0.35);   color: var(--brown-light); }
+    .status-dream { background: rgba(255,255,255,0.05); color: var(--text-muted); }
+
+    @media (max-width: 700px) {
+      .interest-feature { grid-template-columns: 1fr; }
+      .feature-visual { aspect-ratio: 16/9; font-size: 3.5rem; }
+    }

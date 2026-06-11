@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="aboutme.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html" class="active">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="page-header">
+    <h1>About Me</h1>
+    <p>A little glimpse into who I am</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+    <div class="about-grid fade-in">
+      <div>
+        <div class="about-text">
+          <p>Hi there!</p>
+		  <p>You can call me Aleah or Hanan but most of my friend call me Leah or Aleah. I was born at Hospital Tengku Ampuan Afzan also known as HTAA located in Kuantan, Pahang <3.</p>
+          <p>I love to listening to music or read some book during my leisure time. Most of the time, I spent my time at home but I also love to go shopping if I have an extra money.</p>
+          <p>I'm currently study at UiTM Kedah and I'm taking Diploma in Library Informatics. I wish that I can spend more time with my family.</p>
+        </div>
+        <div class="quote-block">
+          <p>"Every moment is a chance to grow, to love, and to leave a little sparkle wherever you go."</p>
+        </div>
+      </div>
+
+      <div class="about-info-block">
+        <video width="400" controls>
+		  <source src="aboutme.mp4" type="video/mp4">
+			Your browser does not support HTML video.
+			</video>
+
+        <h3>Personal Details</h3>
+        <div class="info-row"><span>Full Name</span><span>Nur Aleah Hanan Binti Mat Sulaiman</span></div>
+        <div class="info-row"><span>Date of Birth</span><span>March 8, 2006</span></div>
+        <div class="info-row"><span>Birthplace</span><span>Kuantan, Pahang</span></div>
+		<div class="info-row"><span>Number Phone</span><span>013-309 3768</span></div>
+        <div class="info-row"><span>Nationality</span><span>Malaysian</span></div>
+        <div class="info-row"><span>Sports</span><span>Softball, Rugby Touch, & Volleyball</span></div>
+        <div class="info-row"><span>Status</span><span>Single</span></div>
+        <div class="info-row"><span>Currently</span><span>Learn how to live in a better life</span></div>
+      </div>
+    </div>
+  </div>
+
+<audio id="bgm" autoplay loop>
+    <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio = document.getElementById('bgm');
+
+window.addEventListener('load', () => {
+    const time = localStorage.getItem('audioTime');
+    if (time) audio.currentTime = parseFloat(time);
+
+    audio.play().catch(() => {});
+});
+
+setInterval(() => {
+    localStorage.setItem('audioTime', audio.currentTime);
+}, 1000);
+</script>
+<footer>
+  <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+</footer>
+</main>
+</body>
+</html>

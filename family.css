@@ -1,0 +1,22 @@
+
+    .family-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,169,110,0.15);
+      border-radius: 16px; padding: 2rem;
+      text-align: center; transition: all 0.3s;
+    }
+    .family-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-3px); }
+	
+    }
+    .family-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem; color: var(--cream); margin-bottom: 0.3rem;
+    }
+    .family-role {
+      font-size: 0.8rem; color: var(--gold);
+      text-transform: uppercase; letter-spacing: 0.08em;
+    }
+    .family-note {
+      font-size: 0.85rem; color: var(--text-muted);
+      margin-top: 0.6rem; line-height: 1.5;
+    }

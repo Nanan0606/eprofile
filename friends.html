@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friends</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="friends.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html" class="active">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="page-header">
+    <h1>My Friends</h1>
+    <p>Special people who make life colourful</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+    <div class="friends-banner">
+      <img src="pic/friends.jpeg" alt="Nur Aleah Hanan" align="center">
+	</div>
+  </div>
+   
+  <div class="page-content">
+	 <div class="quote-block fade-in">
+       <p>"Good friends are like stars — you don't always see them, but you always know they're there."</p>
+     </div>
+    <div class="friends-grid fade-in">
+
+      <div class="friend-card">
+        <div class="friend-pic">
+          <img src="pic/amani.jpg" alt="Amani">
+        </div>
+        <div class="friend-name">Amani</div>
+        <div class="friend-tag">Best Friend</div>
+      </div>
+
+      <div class="friend-card">
+        <div class="friend-pic">
+          <img src="pic/yin.jpeg" alt="Yin">
+        </div>
+        <div class="friend-name">Yin</div>
+        <div class="friend-tag">Best Friend</div>
+      </div>
+
+      <div class="friend-card">
+        <div class="friend-pic">
+          <img src="pic/piqah.jpeg" alt="Piqah">
+        </div>
+        <div class="friend-name">Piqah</div>
+        <div class="friend-tag">Best Friend</div>
+      </div>
+
+      <div class="friend-card">
+        <div class="friend-pic">
+          <img src="pic/fariesha.jpeg" alt="Fariesha">
+        </div>
+        <div class="friend-name">Fariesha</div>
+        <div class="friend-tag">Best Friend</div>
+      </div>
+
+      <div class="friend-card">
+        <div class="friend-pic">
+          <img src="pic/tisya.jpeg" alt="Tisya">
+        </div>
+        <div class="friend-name">Tisya</div>
+        <div class="friend-tag">Best Friend</div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+  </footer>
+</main>
+
+<audio id="bgm" autoplay loop>
+  <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+<script>
+const audio = document.getElementById('bgm');
+window.addEventListener('load', () => {
+  const time = localStorage.getItem('audioTime');
+  if (time) audio.currentTime = parseFloat(time);
+  audio.play().catch(() => {});
+});
+setInterval(() => { localStorage.setItem('audioTime', audio.currentTime); }, 1000);
+</script>
+</body>
+</html>

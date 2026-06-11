@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobby</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hobby.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html" class="active">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="page-header">
+    <h1>My Hobbies</h1>
+    <p>What makes my heart come alive</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+    <div class="hobby-grid fade-in">
+      <div class="hobby-card">
+        <span class="swing-ball">⚾</span>
+        <div class="hobby-info">
+          <h3>Softball</h3>
+          <p>My greatest sporting passion. The crack of the bat, the thrill of the pitch, and the bond with teammates makes softball something truly special to me.</p>
+        </div>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon-wrap">🏉</div>
+        <div class="hobby-info">
+          <h3>Rugby Touch</h3>
+          <p>Fast, strategic and full of adrenaline. Rugby touch taught me speed, agility and how to read the game. Working as a team to score is one of the most rewarding feelings.</p>
+        </div>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon-wrap">📸</div>
+        <div class="hobby-info">
+          <h3>Photography</h3>
+          <p>Capturing moments before they fade. I love freezing memories in photographs, whether it's a game day, a family gathering, or a beautiful sunset in Kuantan.</p>
+        </div>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon-wrap">📚</div>
+        <div class="hobby-info">
+          <h3>Reading</h3>
+          <p>Books are my escape. I enjoy motivational books, inspiring biographies of athletes, and stories that light up my imagination after long training days.</p>
+        </div>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon-wrap">🍳</div>
+        <div class="hobby-info">
+          <h3>Cooking</h3>
+          <p>Spending time in the kitchen with my family is one of my favourite things. I love trying out traditional Malaysian recipes and surprising my loved ones.</p>
+        </div>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon-wrap">🎵</div>
+        <div class="hobby-info">
+          <h3>Music</h3>
+          <p>Music keeps me going during long training sessions and tough study nights. My playlist is always a mix of uplifting tracks and calm melodies for focus.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<audio id="bgm" autoplay loop>
+    <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio = document.getElementById('bgm');
+
+window.addEventListener('load', () => {
+    const time = localStorage.getItem('audioTime');
+    if (time) audio.currentTime = parseFloat(time);
+
+    audio.play().catch(() => {});
+});
+
+setInterval(() => {
+    localStorage.setItem('audioTime', audio.currentTime);
+}, 1000);
+</script>
+<footer>
+  <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interest</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="interest.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html" class="active">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+<main>
+  <div class="page-header">
+    <h1>My Interest</h1>
+    <p>The things that spark my curiosity</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+
+    <p class="interest-intro fade-in">
+      Every interest is a doorway into a different world, a place where time passes
+      unnoticed and wonder feels ordinary. Here are the things that pull me in.
+    </p>
+
+    <div class="quote-block fade-in">
+      <p>"The cure for boredom is curiosity. There is no cure for curiosity." — Dorothy Parker</p>
+    </div>
+
+    <div class="section-gap"></div>
+    <div class="section-eyebrow fade-in">What I Love</div>
+    <h2 class="section-title fade-in">Areas of Curiosity</h2>
+
+    <div class="cards-grid fade-in">
+      <div class="interest-card">
+        <div class="card-icon">📚</div>
+        <div class="card-title">Reading</div>
+        <p class="card-desc">From novels to non-fiction, books are where I find ideas I never knew I needed. A good story rearranges the furniture in your mind.</p>
+        <span class="card-tag">Literature</span>
+      </div>
+      <div class="interest-card">
+        <div class="card-icon">🎵</div>
+        <div class="card-title">Music</div>
+        <p class="card-desc">Music is the only language that needs no translation. I love how a single song can carry the weight of an entire memory.</p>
+        <span class="card-tag">Arts</span>
+      </div>
+      <div class="interest-card">
+        <div class="card-icon">🍳</div>
+        <div class="card-title">Cooking</div>
+        <p class="card-desc">Cooking is how I show care. Following a recipe is science; deviating from it is art. Both are equally satisfying.</p>
+        <span class="card-tag">Food</span>
+      </div>
+      <div class="interest-card">
+        <div class="card-icon">👩🏻‍💻</div>
+        <div class="card-title">Documentary</div>
+        <p class="card-desc">There is a quiet power in documentaries. They capture moments of reality, reveal untold stories, and remind us that every life, place, and event has a deeper story waiting to be understood.
+		</p>
+        <span class="card-tag">Truth</span>
+      </div>
+      <div class="interest-card">
+        <div class="card-icon">💻</div>
+        <div class="card-title">Technology</div>
+        <p class="card-desc">Watching tools evolve in real time is endlessly fascinating. Technology isn't the future, it's the present, moving very fast.</p>
+        <span class="card-tag">Digital</span>
+      </div>
+      <div class="interest-card">
+        <div class="card-icon">🎬</div>
+        <div class="card-title">Film &amp; Stories</div>
+        <p class="card-desc">A well-told story whether it's on screen or in print, it can give you an entire life you haven't lived yet.</p>
+        <span class="card-tag">Cinema</span>
+      </div>
+    </div>
+
+    <div class="section-gap"></div>
+    <div class="section-eyebrow fade-in">One Day</div>
+    <h2 class="section-title fade-in">Things I Want to Experience</h2>
+	
+	<table class="bucket-list fade-in">
+      <tr class="bucket-item">
+	    <td >-</td>
+        <td class="bi-icon">🥾</td>
+        <td class="bi-label">Hiking gunung tahan</td>
+        <td class="bi-status status-dream">Dream</td>
+      </tr>
+	  
+      <tr class="bucket-item">
+	    <td>-</td>
+        <td class="bi-icon">📖</td>
+        <td class="bi-label">Read 30 books in a year</td>
+        <td class="bi-status status-soon">In Progress</td>
+      </tr>
+	  
+      <tr class="bucket-item">
+	    <td>-</td>
+        <td class="bi-icon">🗺️</td>
+        <td class="bi-label">Travel to every state in Malaysia</td>
+        <td class="bi-status status-soon">In Progress</td>
+      </tr>
+	  
+      <tr class="bucket-item">
+	    <td>-</td>
+        <td class="bi-icon">👩🏻‍💻</td>
+        <td class="bi-label">Conduct a program outside campus</td>
+        <td class="bi-status status-done">Done ✓</td>
+      </tr>
+	  
+      <tr class="bucket-item">
+	    <td>-</td>
+        <td class="bi-icon">🕶</td>
+        <td class="bi-label">Be a librarian</td>
+        <td class="bi-status status-dream">Dream</td>
+	  </tr>
+		
+      <tr class="bucket-item">
+	    <td>-</td>
+        <td class="bi-icon">🎓</td>
+        <td class="bi-label">Learn a third language</td>
+        <td class="bi-status status-soon">Soon</td>
+	  </tr>
+    </table>
+
+<audio id="bgm" autoplay loop>
+    <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio = document.getElementById('bgm');
+
+window.addEventListener('load', () => {
+    const time = localStorage.getItem('audioTime');
+    if (time) audio.currentTime = parseFloat(time);
+
+    audio.play().catch(() => {});
+});
+
+setInterval(() => {
+    localStorage.setItem('audioTime', audio.currentTime);
+}, 1000);
+</script>
+
+<footer>
+  <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+</footer>
+</main>
+</body>
+</html>

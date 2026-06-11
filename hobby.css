@@ -1,0 +1,26 @@
+    .hobby-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 1.5rem;
+    }
+    .hobby-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,169,110,0.15);
+      border-radius: 16px; padding: 2rem;
+      transition: all 0.3s;
+      display: flex; gap: 1.2rem; align-items: flex-start;
+    }
+    .hobby-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-3px); }
+
+    .hobby-icon-wrap {
+      width: 56px; height: 56px; border-radius: 12px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--brown-warm), var(--brown-accent));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.6rem;
+      border: 1px solid rgba(201,169,110,0.2);
+    }
+    .hobby-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem; color: var(--cream); margin-bottom: 0.4rem;
+    }
+    .hobby-info p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }

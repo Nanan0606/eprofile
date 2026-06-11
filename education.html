@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="timeline.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html" class="active">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="page-header">
+    <h1>Education</h1>
+    <p>My academic journey through the years</p>
+    <div class="gold-divider"></div>
+  </div>
+
+  <div class="page-content">
+    <div class="timeline fade-in">
+
+      <div class="timeline-item">
+        <div class="timeline-year">2013 – 2018</div>
+        <div class="timeline-header">
+          <img class="school-logo" src="pic/skpelindung.png" alt="SK Pelindung logo">
+          <div class="school-name-wrap">
+            <div class="timeline-school">Sekolah Kebangsaan Pelindung</div>
+          </div>
+        </div>
+        <div class="timeline-detail">Completed my primary education and here where I learn to play volleyball and softball from basic with my favourite teacher, Mr. Elias bin Ibrahim</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">2019 – 2022</div>
+        <div class="timeline-header">
+          <img class="school-logo" src="pic/smkpelindung.png" alt="SMK Pelindung logo">
+          <div class="school-name-wrap">
+            <div class="timeline-school">Sekolah Menengah Kebangsaan Pelindung</div>
+          </div>
+        </div>
+        <div class="timeline-detail">Pursued my secondary education while actively representing the school in softball.Here, I am being a coach for softball team and trian them until they can play properly.</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">2022 – 2023</div>
+        <div class="timeline-header">
+          <img class="school-logo" src="pic/mrsmlogo.png" alt="MRSM ATM Bera logo">
+          <div class="school-name-wrap">
+            <div class="timeline-school">Maktab Rendah Sains MARA (MRSM) ATM Bera</div>
+          </div>
+        </div>
+        <div class="timeline-detail">Pursued my secondary education while actively representing the school in rugby touch and play softball with friends during leisure time. Achieved good result in SPM examinations.</div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">2024 – Present</div>
+        <div class="timeline-header">
+          <img class="school-logo" src="pic/uitm.png" alt="UiTM logo">
+          <div class="school-name-wrap">
+            <div class="timeline-school">UiTM Kedah, Diploma in Library Informatics</div>
+          </div>
+        </div>
+        <div class="timeline-detail">Currently pursuing further studies in Diploma in Library Informatics at UiTM Kedah. While focus in study I also join some club and program here to create more memories and experience.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <audio id="bgm" autoplay loop>
+    <source src="bridgerton360.mp3" type="audio/mpeg">
+  </audio>
+  <script>
+    const audio = document.getElementById('bgm');
+    window.addEventListener('load', () => {
+      const time = localStorage.getItem('audioTime');
+      if (time) audio.currentTime = parseFloat(time);
+      audio.play().catch(() => {});
+    });
+    setInterval(() => {
+      localStorage.setItem('audioTime', audio.currentTime);
+    }, 1000);
+  </script>
+
+  <footer>
+    <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+  </footer>
+</main>
+</body>
+</html>

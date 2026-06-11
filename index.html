@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nur Aleah Hanan – Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="pic/homeicon.png"></a>
+  <ul class="nav-links">
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobby.html">Hobby</a></li>
+    <li><a href="interest.html">Interest</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<main id="home-page">
+  <section class="home">
+    <div class="home-photo-wrap">
+		<div class="home-photo-frame">
+			<a href="aboutme.html"><img src="pic/selfie.jpeg" alt="Nur Aleah Hanan"></a>
+		</div>
+	</div>
+
+    <h1 class="home-name">Nur Aleah Hanan</h1>
+    <p class="home-subtitle">binti Mat Sulaiman</p>
+    <p class="home-bio">
+     Born in Kuantan, Pahang on 8 March 2006, I am currently pursuing my Diploma in Library Informatics at UiTM Kedah. As I continue my academic journey, I strive to cherish and appreciate every moment life offers.
+    </p>
+    <div class="home-btns">
+      <a class="btn-primary" href="aboutme.html">Learn More About Me →</a>
+      <a class="btn-secondary" href="gallery.html">View Gallery</a>
+    </div>
+  </section>
+
+  <section class="explore-section">
+    <h2 class="section-title">Explore My World</h2>
+    <div class="cards-grid">
+      <a class="card" href="education.html">
+        <div class="card-icon">🎓</div>
+        <div class="card-title">Education</div>
+        <div class="card-desc">My academic journey and achievements throughout the years.</div>
+      </a>
+      <a class="card" href="hobby.html">
+        <div class="card-icon">⚾</div>
+        <div class="card-title">Hobby</div>
+        <div class="card-desc">What I love to do? from softball fields to rugby pitches.</div>
+      </a>
+      <a class="card" href="friends.html">
+        <div class="card-icon">🤝</div>
+        <div class="card-title">Friends</div>
+        <div class="card-desc">Special people in my life who make every day brighter.</div>
+      </a>
+      <a class="card" href="family.html">
+        <div class="card-icon">🏠</div>
+        <div class="card-title">Family</div>
+        <div class="card-desc">The people who shaped me and hold my heart.</div>
+      </a>
+      <a class="card" href="gallery.html">
+        <div class="card-icon">📸</div>
+        <div class="card-title">Gallery</div>
+        <div class="card-desc">Memories captured in moments I'll treasure forever.</div>
+      </a>
+	  <a class="card" href="interest.html">
+        <div class="card-icon">🎀</div>
+        <div class="card-title">Interest</div>
+        <div class="card-desc">The things I enjoy, admire, and love learning more about.</div>
+      </a>
+    </div>
+  </section>
+<audio id="bgm" autoplay loop>
+    <source src="bridgerton360.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const audio = document.getElementById('bgm');
+
+window.addEventListener('load', () => {
+    const time = localStorage.getItem('audioTime');
+    if (time) audio.currentTime = parseFloat(time);
+
+    audio.play().catch(() => {});
+});
+
+setInterval(() => {
+    localStorage.setItem('audioTime', audio.currentTime);
+}, 1000);
+</script>
+<footer>
+  <p>&copy; 2026 Nur Aleah Hanan. All Rights Reserved.</p>
+</footer>
+</main>
+</body>
+</html>
